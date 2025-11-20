@@ -1,0 +1,13 @@
+streamlit
+google-generativeai
+google-cloud-texttospeech
+google-auth
+vertexai
+requests
+beautifulsoup4
+sentence-transformers
+scikit-learn
+contentful
+pytz
+numpy
+pandas
